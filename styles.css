@@ -1,0 +1,146 @@
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f7f3;
+  color: #3b2f2f;
+  line-height: 1.8;
+}
+
+section.page {
+  min-height: 100vh;
+  padding: 100px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url("background.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 20px;
+  margin: 60px auto;
+  width: 85%;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* HOME */
+.home h1 {
+  font-size: 3rem;
+  color: #5c2b0a;
+}
+
+.home p {
+  font-size: 1.2rem;
+  margin: 20px 0 30px;
+  color: #3b2f2f;
+}
+
+.home .buttons {
+  display: flex;
+  gap: 20px;
+}
+
+button {
+  background-color: #c8a46d;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  color: #fff;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #a6783b;
+}
+
+/* ARTIKEL */
+.artikel {
+  background-color: #d7cab1d8;
+  text-align: justify;
+}
+
+.artikel h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #561c00;
+}
+
+.nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+/* TENTANG TOPIK */
+.topik {
+  background-color: #b68d5cdb;
+}
+
+.topik h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/* TENTANG SAYA */
+.tentangsaya {
+  background-color: #bca787d8;
+}
+
+.tentangsaya .profile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.tentangsaya img {
+  width: 230px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.tentangsaya .bio {
+  max-width: 600px;
+}
+
+/* THANKS */
+.thanks {
+  background-color: #a67449d1;
+  color: white;
+}
+
+.thanks h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  section.page {
+    width: 95%;
+    padding: 80px 5%;
+  }
+
+  .tentangsaya .profile {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .tentangsaya img {
+    width: 60%;
+  }
+}

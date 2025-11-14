@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Merayakan Perbedaan</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ====== HOME ====== -->
+    <section id="home" class="page home">
+      <div class="content">
+        <h1>Merayakan Perbedaan:</h1>
+        <p>
+          Keanekaragaman Agama, Budaya, dan Tradisi sebagai Cermin Toleransi di
+          Indonesia
+        </p>
+        <div class="buttons">
+          <button onclick="scrollToSection('artikel')">Artikel</button>
+          <button onclick="scrollToSection('tentangsaya')">Tentang Saya</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== ARTIKEL ====== -->
+    <section id="artikel" class="page artikel">
+      <h2>Artikel Ilmiah Populer</h2>
+      <p>
+        Di dunia global, Indonesia dikenal sebagai salah satu negara yang kaya
+        akan keberagaman, karena kita bisa menemukan banyak agama, suku,
+        bahasa, budaya, adat, dan tradisi yang berbeda-beda. Semua ini membuat
+        Indonesia begitu istimewa. Namun, di balik keindahan perbedaan ini, ada
+        satu hal penting yang harus kita jaga agar semuanya tetap harmonis:
+        toleransi.
+      </p>
+
+      <p>
+        Toleransi berarti menghormati dan menghargai orang lain, meskipun mereka
+        berbeda dari kita. Sikap ini menjadi dasar kehidupan masyarakat
+        Indonesia sejak dulu. Tanpa toleransi, keberagaman yang indah bisa
+        berubah menjadi perpecahan.
+      </p>
+
+      <p>
+        Masyarakat Indonesia sudah lama dikenal di dunia global bahwa kami
+        memiliki semangat gotong royong dan berkah rasa. Hal ini terlihat dari
+        cara kita saling menghargai antar agama dan antar budaya di seluruh
+        Indonesia. Misalnya, ketika umat Islam merayakan Idul Fitri, umat lain
+        ikut menjaga keamanan atau sekadar mengucapkan selamat.
+      </p>
+
+      <div class="nav-buttons">
+        <button onclick="scrollToSection('home')">Beranda</button>
+        <button onclick="scrollToSection('topik')">Selanjutnya</button>
+      </div>
+    </section>
+
+    <!-- ====== TENTANG TOPIK ====== -->
+    <section id="topik" class="page topik">
+      <h2>Tentang Topik</h2>
+      <p>
+        Saya memilih topik ini karena di dunia sekarang banyak masalah muncul
+        akibat kurangnya toleransi. Masih sering terjadi konflik karena
+        perbedaan agama, suku, atau budaya, baik di luar negeri maupun di
+        Indonesia sendiri. Dengan membahas topik ini, saya ingin menunjukkan
+        betapa pentingnya saling menghargai agar perbedaan tidak menjadi alasan
+        untuk bertengkar, tetapi menjadi kekuatan untuk menjaga perdamaian dan
+        persatuan.
+      </p>
+      <div class="nav-buttons">
+        <button onclick="scrollToSection('artikel')">Beranda</button>
+        <button onclick="scrollToSection('tentangsaya')">Selanjutnya</button>
+      </div>
+    </section>
+
+    <!-- ====== TENTANG SAYA ====== -->
+    <section id="tentangsaya" class="page tentangsaya">
+      <h2>Tentang Saya</h2>
+      <div class="profile">
+        <img src="foto_vanesa.png" alt="Vanesa Wijaya Irawan" />
+        <div class="bio">
+          <p>
+            Halo semuanya! Nama saya <strong>Vanesa Wijaya Irawan</strong> dan
+            ini adalah artikel yang saya tulis untuk proyek IDP saya. Saya
+            bangga hidup di tengah keberagaman agama, budaya, dan bahasa.
+            Toleransi adalah kunci agar semua perbedaan bisa berjalan selaras.
+          </p>
+          <p>
+            Saya percaya bahwa setiap perbedaan membawa keindahan tersendiri.
+            Dari hal kecil seperti menyapa, merayakan hari besar, hingga bekerja
+            sama — semuanya menunjukkan semangat persatuan yang tak tergantikan.
+          </p>
+        </div>
+      </div>
+      <div class="nav-buttons">
+        <button onclick="scrollToSection('topik')">Kembali</button>
+        <button onclick="scrollToSection('thanks')">Selanjutnya</button>
+      </div>
+    </section>
+
+    <!-- ====== TERIMA KASIH ====== -->
+    <section id="thanks" class="page thanks">
+      <h2>Terima Kasih</h2>
+      <p>
+        Terima kasih sudah membaca dan mendukung semangat toleransi di
+        Indonesia.
+      </p>
+    </section>
+
+    <script>
+      function scrollToSection(id) {
+        document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+      }
+    </script>
+  </body>
+</html>
